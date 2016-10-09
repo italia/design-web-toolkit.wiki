@@ -22,8 +22,9 @@ Ci sono inoltre alcuni importanti motivi per i quali è stato ritenuto opportuno
 4. tutti i componenti di uso comune non forniti dal framework (es. gallerie, mappe interattive, calendario eventi, ...) richiederebbero comunque una implementazione custom
 5. una implementazione totalmente personalizzata permette in ogni caso di incorporare elementi estratti dai framework più popolari (per la natura open source dei progetti)
 
-______
-In merito alle problematiche introdotte da una implementazione totalmente custom:
+
+#### In merito alle problematiche introdotte da una implementazione totalmente custom:
+
 
 1. “utilizzare Bootstrap3 faciliterebbe l’adozione del toolkit perché l’effort stimato per integrare l’esistente con il nuovo materiale è minore di quello richiesto per un refactoring completo”: sono previsti accorgimenti che permettono di incorporare i componenti del toolkit (es. header) in progetti esistenti. in questo modo, in aggiunta ai vantaggi già menzionati, si evita di penalizzare tutti coloro che _non usano_ Bootstrap3
 2. “utilizzare Bootstrap3 faciliterebbe l’adozione del toolkit perché gli sviluppatori sono già formati e la documentazione è migliore di quanto può esserlo quella di un toolkit custom”: l’effort per comprendere e utilizzare i necessari costrutti è del tutto sostenibile: snippet di codice HTML sono a corredo di ogni esempio. Inoltre la documentazione del tookit è il compendio di quella dei moduli utilizzati (es. i plugin javascript o le classi SuitCSS) che risulta essere esaustiva nella maggior parte dei casi
