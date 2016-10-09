@@ -1,6 +1,6 @@
 ## Obiettivi dell’implementazione di riferimento delle Linee guida di design
 
-Lo sviluppo del toolkit vuole perseguire i seguenti obiettivi:
+Lo sviluppo del toolkit persegue i seguenti obiettivi:
 
 1. chiarire l’output atteso, ovvero quale aspetto deve avere il sito web per risultare conforme alle linee guida limitatamente alle indicazioni sul visual design
 2. presentare pattern e template in modo da poter essere discussi, condivisi e migliorati recependo i contributi della community e i risultati dei test di usabilità
