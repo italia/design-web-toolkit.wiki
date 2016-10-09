@@ -1,1 +1,1 @@
-Welcome to the ita-web-toolkit wiki!
+[Domande frequenti](Domande-frequenti)
