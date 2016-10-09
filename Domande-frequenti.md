@@ -30,7 +30,7 @@ In merito alle problematiche introdotte da una implementazione totalmente custom
 
 ### Devo pianificare un refactoring se sul mio sito utilizzo Bootstrap (o un qualsiasi altro framework) ?
 
-No. L’utilizzo di una tecnologia piuttosto che un’altra non è vincolante e la valutazione su quanto sia conveniente o meno è lasciata al fornitore. Il fornitore è tenuto a garantire una qualità equivalente a prescindere dalla tecnologia utilizzata, la PA è tenuta a sapere che l’utilizzo del toolkit permette di risparmiare sui tempi di sviluppo nel caso voglia adeguarsi alle LG.
+No. A oggi l’utilizzo di una tecnologia piuttosto che un’altra non è vincolante e la valutazione su quanto sia conveniente o meno è lasciata al fornitore. Il fornitore è tenuto a garantire una qualità equivalente a prescindere dalla tecnologia utilizzata, la PA è tenuta a sapere che, raggiunto lo stato di maturità', l’utilizzo del toolkit permetterà di risparmiare sui tempi di sviluppo nel caso voglia adeguarsi alle LG.
 
 ### È possibile incorporare i componenti del toolkit nel mio sito se utilizzo un altro framework CSS ?
 
