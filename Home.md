@@ -9,4 +9,11 @@ Lo sviluppo del toolkit persegue i seguenti obiettivi:
 5. fornire un tool che faciliti una rapida prototipazione dei siti in modo da poter coinvolgere gli utenti fin dalle prime fasi di progettazione
 6. convogliare, in un unico framework di sviluppo, i contributi della community di design.italia.it, l'esperienza sul campo dei fornitori della PA e le competenze tecniche degli sviluppatori
 
+### Stato del progetto
+
+Nel settembre 2016 è rilasciata la versione iniziale (0.1.0).
+
+La prima release ritenuta adatta all'utilizzo in produzione sarà la 1.0 secondo quanto stabilito nella roadmap:
+[https://italia-it.github.io/ita-web-toolkit/docs/roadmap.html]
+
 [Domande frequenti](Domande-frequenti)
