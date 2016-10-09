@@ -2,7 +2,7 @@
 
 Lo sviluppo del toolkit persegue i seguenti obiettivi:
 
-1. chiarire l’output atteso, ovvero quale aspetto deve avere il sito web per risultare conforme alle linee guida limitatamente alle indicazioni sul visual design
+1. chiarire l’output atteso, ovvero quale aspetto deve avere il sito web per risultare conforme alle linee guida (limitatamente alle indicazioni sul visual design)
 2. presentare pattern e template in modo da poter essere discussi, condivisi e migliorati recependo i contributi della community e i risultati dei test di usabilità
 3. mostrare quali componenti dinamici (widget javascript) è possibile utilizzare per soddisfare i requisiti di accessibilità richiesti dalla normativa
 4. mettere a disposizione di fornitori e PA materiale riutilizzabile nell’implementazione del frontend del sito
