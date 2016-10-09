@@ -13,7 +13,7 @@ Lo sviluppo del toolkit persegue i seguenti obiettivi:
 
 Nel settembre 2016 è rilasciata la versione iniziale (0.1.0).
 
-La prima release ritenuta adatta all'utilizzo in produzione sarà la 1.0 secondo quanto stabilito nella roadmap:
-[https://italia-it.github.io/ita-web-toolkit/docs/roadmap.html]
+La prima release ritenuta adatta all'utilizzo in produzione sarà la 1.0 secondo quanto stabilito nella roadmap.
 
-[Domande frequenti](Domande-frequenti)
+- [Roadmap](https://italia-it.github.io/ita-web-toolkit/docs/roadmap.html)
+- [Domande frequenti](Domande-frequenti)
