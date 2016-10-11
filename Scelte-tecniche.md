@@ -6,7 +6,7 @@
 
 ## Perchè SuitCSS
 
-1. SuitCSS non è un framework di component; è una libreria di classi di utilità che possono o meno esser utilizzate. In questo modo i componenti possono essere definiti in maniera totalmente autonoma
+1. SuitCSS non è un framework di componenti; è una libreria di classi di utilità che possono o meno esser utilizzate. In questo modo i componenti possono essere definiti in maniera totalmente autonoma
 2. La longevità di una classe di utilità è superiore a quella delle classi per i componenti: è probabile che una classe del tipo `u-floatLeft { float: left; }` non sarà mai rifattorizzata e, laddove dovesse accadere, è ipotizzabile poterla mantenere internamente
 3. A differenza di Bootstrap SuitCSS ha delle [rigide regole di nomenclatura](https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md), il che facilita la collaborazione senza "interferenze" limitando nel contempo il CSS globale (le classi sono tutte in _opt-in_)
 
