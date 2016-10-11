@@ -1,6 +1,6 @@
 ## Perchè PostCSS e non Sass
 
-1. L'utilizzo di Sass è spesso in tandem con quello di PostCSS (autoprefixer e/o cssnano); pertanto si è scelto di escludere Sass per semplificare lo stack risparmiando una tecnologia
+1. L'utilizzo di Sass è spesso in tandem con quello di PostCSS ([autoprefixer](https://github.com/postcss/autoprefixer) e/o cssnano[http://cssnano.co/]); pertanto la scelta è stata escludere Sass per semplificare lo stack risparmiando una tecnologia
 2. È possibile utilizzare PostCSS con la sintassi di Sass (https://github.com/jonathantneal/precss)
 3. Tuttavia è stato ritenuto opportuno non farlo (es. lasciando fuori i mixin) e utilizzare invece una sintassi più vicina ai prossimi _standard_ CSS (es. variabili custom) con un approccio _future-proof_ (http://cssnext.io/). È ipotizzabile fare a meno di qualche plugin quando il supporto dei browser sarà migliore
 
