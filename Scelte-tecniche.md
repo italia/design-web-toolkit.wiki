@@ -15,7 +15,7 @@
 1. La semantica dell'HTML riguarda l'utilizzo corretto dei tag (es. `section` o `nav` al posto di `div`) e non le classi applicate agli elementi; i nomi delle classi veicolano un'informazione per gli sviluppatori, non servono alle macchine né agli utenti
 2. Attingere a un parco di classi di utilità è senza ombra di dubbio utile, tant'è che sono state [introdotte anche in Bootstrap4](https://v4-alpha.getbootstrap.com/components/utilities/), una tendenza che va di pari passo con l'affermarsi di framework quali http://tachyons.io/ o http://www.basscss.com/
 
-## L'utilizzo della direttiva @extend non è una _bad-practice_ ?
+## L'utilizzo della direttiva @extend non è una _bad practice_ ?
 
 1. Molte tra le problematiche segnalate nell'articolo [Why You Should Avoid Sass @extend](https://www.sitepoint.com/avoid-sass-extend/) non si verificano utilizzando il [corrispondente plugin di PostCSS](https://github.com/travco/postcss-extend). 
 2. Il resto delle problematiche è risolto limitando l'utilizzo di `@extend` alle sole classi di utilità, il che ne limita gli _effetti collaterali_ (ref. https://marvelapp.com/styleguide/overview/introduction)
