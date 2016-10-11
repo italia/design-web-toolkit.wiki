@@ -7,13 +7,13 @@
 ## Perchè SuitCSS
 
 1. SuitCSS non è un framework di component; è una libreria di classi di utilità che possono o meno esser utilizzate. In questo modo i componenti possono essere definiti in maniera totalmente autonoma
-2. La longevità di una classe di utilità è superiore a quella delle classi per i componenti: è probabile che una classe del tipo `u-floatLeft { float: left; }` non sarà mai rifattorizzata e laddove dovesse accadere è ipotizzabile poterla mantenere internamente
+2. La longevità di una classe di utilità è superiore a quella delle classi per i componenti: è probabile che una classe del tipo `u-floatLeft { float: left; }` non sarà mai rifattorizzata e, laddove dovesse accadere, è ipotizzabile poterla mantenere internamente
 3. A differenza di Bootstrap SuitCSS ha delle [rigide regole di nomenclatura](https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md), il che facilita la collaborazione senza "interferenze" limitando nel contempo il CSS globale (le classi sono tutte in _opt-in_)
 
 ## Ci sono troppe classi nell'HTML, non è semantico !
 
 1. La semantica dell'HTML riguarda l'utilizzo corretto dei tag (es. `section` o `nav` al posto di `div`) e non le classi applicate agli elementi; i nomi delle classi veicolano un'informazione per gli sviluppatori, non servono alle macchine né agli utenti
-2. Attingere a un parco di classi di utilità è senza ombra di dubbio utile, tant'è che sono state [introdotte anche in Bootstrap4](https://v4-alpha.getbootstrap.com/components/utilities/), una tendenza che va di pari passo con l'affermarsi di framework quali [Tachyons](http://tachyons.io/) o [BassCSS](http://www.basscss.com/) nonché l'utilizzo di stili inline per framework Javascript quali [React](https://facebook.github.io/react/)
+2. Attingere a un parco di classi di utilità è senza ombra di dubbio utile, tant'è che sono state [introdotte anche in Bootstrap4](https://v4-alpha.getbootstrap.com/components/utilities/), una tendenza che va di pari passo con l'affermarsi di framework quali [Tachyons](http://tachyons.io/) o [BassCSS](http://www.basscss.com/) nonché l'utilizzo di stili inline o [CSS modules](https://github.com/css-modules/css-modules) per framework Javascript quali [React](https://facebook.github.io/react/)
 
 ## L'utilizzo della direttiva @extend non è una _bad practice_ ?
 
