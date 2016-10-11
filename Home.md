@@ -17,3 +17,4 @@ La prima release ritenuta adatta all'utilizzo in produzione sarà la 1.0 secondo
 
 - [Roadmap](https://italia-it.github.io/ita-web-toolkit/docs/roadmap.html)
 - [Domande frequenti](Domande-frequenti)
+- [Scelte tecniche](Scelte-tecniche)
