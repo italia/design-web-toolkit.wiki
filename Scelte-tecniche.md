@@ -18,7 +18,7 @@
 ## L'utilizzo della direttiva @extend non è una _bad practice_ ?
 
 1. Molte tra le problematiche segnalate nell'articolo [Why You Should Avoid Sass @extend](https://www.sitepoint.com/avoid-sass-extend/) non si verificano utilizzando il [corrispondente plugin di PostCSS](https://github.com/travco/postcss-extend). 
-2. Il resto delle problematiche è risolto limitando l'utilizzo di `@extend` alle sole classi di utilità, il che ne limita gli _effetti collaterali_ (ref. https://marvelapp.com/styleguide/overview/introduction)
+2. Il resto delle problematiche è risolto limitando l'utilizzo di `@extend` alle sole classi di utilità, il che ne scongiura gli _effetti collaterali_ (ref. https://marvelapp.com/styleguide/overview/introduction)
 3. Solo tramite `@extend` è possibile _riutilizzare le classi di utilità_ all'interno del CSS; ciò risulta particolarmente significativo per il riuso delle classi _responsive_ (es. tipografia, margini e padding)
 
 
