@@ -12,7 +12,7 @@ B4 è un framework moderno e sembra porre quell’attenzione all’accessibilit�
 
 1. la prima versione (alpha) di Bootstrap 4 è apparsa ad agosto 2015. A settembre 2016 non è ancora stata rilasciata la versione 1.0, pertanto non era possibile pianificare il rilascio di materiale basato su una prima release stabile di B4
 2. nel passaggio a B4 si perde il vantaggio della “popolarità” (diffusione) del framework: essendo cambiate le classi e i componenti Javascript, sarebbe comunque necessario un refactoring da parte di chi già utilizza B3
-3. B4 non supporterà IE8. Seppur nelle LG è consigliata la compatibilità con IE10+, è sensato lasciare quantomeno aperta la possibilità di supportare IE8/9
+3. [B4 non supporta IE8/9](https://github.com/twbs/bootstrap/pull/21389#issuecomment-268992561). Seppur nelle LG è consigliata la compatibilità con IE10+, è sensato lasciare quantomeno aperta la possibilità di supportare i browser che non supportano flexbox.
 
 Ci sono inoltre alcuni importanti motivi per i quali è stato ritenuto opportuno non vincolarsi ad alcun framework (B4 compreso):
 
